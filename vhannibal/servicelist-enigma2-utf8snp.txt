@@ -63,6 +63,7 @@
 1_0_19_78_4B0_110_820000_0_0_0        |  20Mediaset HD                                    |  78_4B0_110_820000=--------                              |  20mediaset hd=20mediasethd
 1_0_1_759B_422_1_C00000_0_0_0         |  24 HORAS                                         |  759B_422_1_C00000=--------                              |  24 horas=tve24h
 1_0_1_1C_2580_D5_820000_0_0_0         |  24 Kitchen                                       |  1C_2580_D5_820000=--------                              |  24 kitchen=24kitchen
+1_0_2_C_2580_D5_820000_0_0_0          |  24 Kitchen                                       |  C_2580_D5_820000=radionrjenergy-busohetheg              |  24 kitchen=24kitchen
 1_0_19_DAE_1F40_13E_820000_0_0_0      |  24h                                              |  DAE_1F40_13E_820000=--------                            |  24h=tve24h
 1_0_1F_2C8A_41A_1_C00000_0_0_0        |  24h                                              |  2C8A_41A_1_C00000=--------                              |  24h=tve24h
 1_0_19_87_4B0_110_820000_0_0_0        |  27Twentyseven HD                                 |  87_4B0_110_820000=--------                              |  27twentyseven hd=27twentysevenmediasethd
@@ -107,7 +108,6 @@
 1_0_16_F1_25E4_D5_820000_0_0_0        |  AMS                                              |  F1_25E4_D5_820000=--------                              |  ams=automotorsport
 1_0_19_24B9_446_1_C00000_0_0_0        |  ANIMAUX                                          |  24B9_446_1_C00000=--------                              |  animaux=animaux
 1_0_1_5AE_170C_13F_820000_0_0_0       |  ANIMAUX                                          |  5AE_170C_13F_820000=--------                            |  animaux=animaux
-1_0_2_2E2_1B58_13E_820000_0_0_0       |  ANNI 60                                          |  2E2_1B58_13E_820000=--------                            |  anni 60=radioitaliaanni60
 1_0_1_134_157C_13E_820000_0_0_0       |  ANT1 HD                                          |  134_157C_13E_820000=--------                            |  ant1 hd=ant1hd
 1_0_1_140C_5DC_13E_820000_0_0_0       |  ANTENA                                           |  140C_5DC_13E_820000=--------                            |  antena=antenahd
 1_0_1_772C_416_1_C00000_0_0_0         |  ANTENA 3                                         |  772C_416_1_C00000=--------                              |  antena 3=antena3
@@ -144,6 +144,7 @@
 1_0_1_13FF_5DC_13E_820000_0_0_0       |  Active Family                                    |  13FF_5DC_13E_820000=--------                            |  active family=activefamily
 1_0_1_1BC1_17D4_13E_820000_0_0_0      |  Adult Pack Info                                  |  1BC1_17D4_13E_820000=--------                           |  adult pack info=playboytv
 1_0_1_1BD4_17D4_13E_820000_0_0_0      |  Adult Pack Info                                  |  1BD4_17D4_13E_820000=--------                           |  adult pack info=playboytv
+1_0_19_2_2E18_B0_820000_0_0_0         |  Agadir                                           |  2_2E18_B0_820000=--------                               |  agadir=radioagadir
 1_0_2_32_2E18_B0_820000_0_0_0         |  Agadir                                           |  32_2E18_B0_820000=--------                              |  agadir=radioagadir
 1_0_16_C8_25E4_D5_820000_0_0_0        |  Agro TV                                          |  C8_25E4_D5_820000=--------                              |  agro tv=agrotv
 1_0_1_5_2E18_B0_820000_0_0_0          |  Al Aoula Inter                                   |  5_2E18_B0_820000=--------                               |  al aoula inter=alaoulainter
@@ -158,7 +159,6 @@
 1_0_19_643_2454_13E_820000_0_0_0      |  Al Jazeera Live HD                               |  643_2454_13E_820000=--------                            |  al jazeera live hd=aljazeera
 1_0_19_642_2454_13E_820000_0_0_0      |  Al Jazeera Now HD                                |  642_2454_13E_820000=--------                            |  al jazeera now hd=aljazeera
 1_0_1_1328_33F4_13E_820000_0_0_0      |  Al Karma TV-ME                                   |  1328_33F4_13E_820000=--------                           |  al karma tv-me=alkarmatvmiddleeast
-1_0_19_1_2E18_B0_820000_0_0_0         |  Al Maghribia HD                                  |  1_2E18_B0_820000=--------                               |  al maghribia hd=almaghribia
 1_0_19_2530_13EF_13E_820000_0_0_0     |  Al Mashhad                                       |  2530_13EF_13E_820000=--------                           |  al mashhad=almashhad
 1_0_19_1FB_384_13E_820000_0_0_0       |  Al Mayadeen HD                                   |  1FB_384_13E_820000=--------                             |  al mayadeen hd=almayadeen
 1_0_1_32CB_190_13E_820000_0_0_0       |  Ale Kino+ HD                                     |  32CB_190_13E_820000=--------                            |  ale kino+ hd=alekinoplushd
@@ -173,9 +173,10 @@
 1_0_19_3B66_12C_13E_820000_0_0_0      |  Animal Planet Poland HD                          |  3B66_12C_13E_820000=--------                            |  animal planet poland hd=animalplanethd-clivebesle
 1_0_19_2FC_5_85_C00000_0_0_0          |  Anixe+                                           |  2FC_5_85_C00000=--------                                |  anixe+=anixeplus
 1_0_19_526C_41D_1_C00000_0_0_0        |  AnixeHD Serie                                    |  526C_41D_1_C00000=--------                              |  anixehd serie=anixehdserie
+1_0_2_2E2_1B58_13E_820000_0_0_0       |  Anni 60                                          |  2E2_1B58_13E_820000=--------                            |  anni 60=radioitaliaanni60
 1_0_16_13A6_2710_D5_820000_0_0_0      |  Antena 3                                         |  13A6_2710_D5_820000=--------                            |  antena 3=antena3
 1_0_1F_2BC0_40C_1_C00000_0_0_0        |  Antena 3                                         |  2BC0_40C_1_C00000=--------                              |  antena 3=antena3
-1_0_A_2CB_1B58_13E_820000_0_0_0       |  Antena1                                          |  2CB_1B58_13E_820000=--------                            |  antena1=rtpantena1
+1_0_2_2CB_1B58_13E_820000_0_0_0       |  Antena1                                          |  2CB_1B58_13E_820000=--------                            |  antena1=rtpantena1
 1_0_A_28F6_425_1_C00000_0_0_0         |  Antenne Brbg.                                    |  28F6_425_1_C00000=--------                              |  antenne brbg.=--------
 1_0_1_75B0_422_1_C00000_0_0_0         |  Antig. ALQUILER G1                               |  75B0_422_1_C00000=--------                              |  antig. alquiler g1=movistaralquiler
 1_0_1F_13BA_3EA_1_C00000_0_0_0        |  Aragon TV                                        |  13BA_3EA_1_C00000=--------                              |  aragon tv=aragontv
@@ -184,10 +185,8 @@
 1_0_16_259_251C_D5_820000_0_0_0       |  Arena Life                                       |  259_251C_D5_820000=--------                             |  arena life=arenalife
 1_0_19_138F_2710_D5_820000_0_0_0      |  Arena Plus HD                                    |  138F_2710_D5_820000=--------                            |  arena plus hd=arenaplus
 1_0_16_33FF_3ED_1_C00000_0_0_0        |  Aristo TV                                        |  33FF_3ED_1_C00000=--------                              |  aristo tv=aristotv
-1_0_19_A_2E18_B0_820000_0_0_0         |  Arryadia HD                                      |  A_2E18_B0_820000=--------                               |  arryadia hd=arryadia
 1_0_1_1381_33F4_13E_820000_0_0_0      |  Arte Investimenti                                |  1381_33F4_13E_820000=--------                           |  arte investimenti=arteinvestimenti
 1_0_19_252F_13EF_13E_820000_0_0_0     |  Asharq News Channel HD                           |  252F_13EF_13E_820000=--------                           |  asharq news channel hd=asharqbusinessbloomberg
-1_0_19_6_2E18_B0_820000_0_0_0         |  Assadissa HD                                     |  6_2E18_B0_820000=--------                               |  assadissa hd=assadissahd
 1_0_1_1_0_1_C0AE29_0_0_0              |  Astra 1 Service 1                                |  1_0_1_C0AE29=--------                                   |  astra 1 service 1=ses
 1_0_1_2_0_1_C0AE29_0_0_0              |  Astra 1 Service 2                                |  2_0_1_C0AE29=--------                                   |  astra 1 service 2=ses
 1_0_1_3_0_1_C0AE29_0_0_0              |  Astra 1 Service 3                                |  3_0_1_C0AE29=--------                                   |  astra 1 service 3=ses
@@ -212,7 +211,7 @@
 1_0_1F_2BC3_40C_1_C00000_0_0_0        |  Atreseries                                       |  2BC3_40C_1_C00000=--------                              |  atreseries=atreseries
 1_0_2_F_2580_D5_820000_0_0_0          |  Avtoradio                                        |  F_2580_D5_820000=--------                               |  avtoradio=avtoradio-busohetheg
 1_0_1_2C0_14B4_13E_820000_0_0_0       |  Ayozat TV                                        |  2C0_14B4_13E_820000=--------                            |  ayozat tv=ayozat
-1_0_19_326_3BC4_13E_820000_0_0_0      |  BAHRAIN TV                                       |  326_3BC4_13E_820000=--------                            |  bahrain tv=bahraintv
+1_0_19_326_3BC4_1_820000_0_0_0        |  BAHRAIN TV                                       |  326_3BC4_1_820000=--------                              |  bahrain tv=bahraintv
 1_0_1_759E_422_1_C00000_0_0_0         |  BAJO DEMANDA                                     |  759E_422_1_C00000=--------                              |  bajo demanda=movistarplus
 1_0_1_7832_428_1_C00000_0_0_0         |  BAR4HD                                           |  7832_428_1_C00000=--------                              |  bar4hd=--------
 1_0_A_28A2_40F_1_C00000_0_0_0         |  BAYERN 3                                         |  28A2_40F_1_C00000=--------                              |  bayern 3=bayern3
@@ -256,9 +255,9 @@
 1_0_19_1DB4_434_1_C00000_0_0_0        |  BFM TV                                           |  1DB4_434_1_C00000=--------                              |  bfm tv=bfmtv
 1_0_1_587_170C_13F_820000_0_0_0       |  BFM TV                                           |  587_170C_13F_820000=--------                            |  bfm tv=bfmtv
 1_0_16_139C_2710_D5_820000_0_0_0      |  BG Music Channel                                 |  139C_2710_D5_820000=--------                            |  bg music channel=bgmusicchannel
-1_0_2_A_2580_D5_820000_0_0_0          |  BG RADIO                                         |  A_2580_D5_820000=--------                               |  bg radio=bgradio
 1_0_2_1E_2580_D5_820000_0_0_0         |  BG on Air                                        |  1E_2580_D5_820000=--------                              |  bg on air=bulgariaonair
 1_0_1_2B_2580_D5_820000_0_0_0         |  BHTV                                             |  2B_2580_D5_820000=--------                              |  bhtv=bulgarskakhristiyanskatv
+1_0_2_B_2580_D5_820000_0_0_0          |  BHTV                                             |  B_2580_D5_820000=--------                               |  bhtv=bulgarskakhristiyanskatv
 1_0_2_30_2580_D5_820000_0_0_0         |  BNR Blagoevgrad                                  |  30_2580_D5_820000=--------                              |  bnr blagoevgrad=bnrradioblagoevgrad
 1_0_2_25_2580_D5_820000_0_0_0         |  BNR Burgas                                       |  25_2580_D5_820000=--------                              |  bnr burgas=bnrburgas
 1_0_2_13_2580_D5_820000_0_0_0         |  BNR HORIZONT                                     |  13_2580_D5_820000=--------                              |  bnr horizont=bnrhorizont
@@ -482,7 +481,7 @@
 1_0_1_1361_33F4_13E_820000_0_0_0      |  Canale Italia 83                                 |  1361_33F4_13E_820000=--------                           |  canale italia 83=canaleitalia83
 1_0_1_1362_33F4_13E_820000_0_0_0      |  Canale Italia 84                                 |  1362_33F4_13E_820000=--------                           |  canale italia 84=canaleitalia84
 1_0_19_7A_4B0_110_820000_0_0_0        |  Canale5 HD                                       |  7A_4B0_110_820000=--------                              |  canale5 hd=canale5hd
-1_0_A_4256_3DB8_13E_820000_0_0_0      |  Canzoni Napoletane                               |  4256_3DB8_13E_820000=--------                           |  canzoni napoletane=canzoninapoletane
+1_0_2_4256_3DB8_13E_820000_0_0_0      |  Canzoni Napoletane                               |  4256_3DB8_13E_820000=--------                           |  canzoni napoletane=canzoninapoletane
 1_0_16_194_B_85_C00000_0_0_0          |  Cartoon Network                                  |  194_B_85_C00000=--------                                |  cartoon network=cartoonnetwork
 1_0_19_37B2_2260_FBFF_820000_0_0_0    |  Cartoon Network                                  |  37B2_2260_FBFF_820000=--------                          |  cartoon network=cartoonnetwork
 1_0_19_10E5_3E8_13E_820000_0_0_0      |  Cartoon Network Poland HD                        |  10E5_3E8_13E_820000=--------                            |  cartoon network poland hd=cartoonnetwork
@@ -492,6 +491,7 @@
 1_0_19_85_4B0_110_820000_0_0_0        |  Cartoonito HD                                    |  85_4B0_110_820000=--------                              |  cartoonito hd=cartoonitohd
 1_0_1_1BD2_17D4_13E_820000_0_0_0      |  Cartoonito HD                                    |  1BD2_17D4_13E_820000=--------                           |  cartoonito hd=cartoonitohd
 1_0_19_10E4_3E8_13E_820000_0_0_0      |  Cartoonito Poland HD                             |  10E4_3E8_13E_820000=--------                            |  cartoonito poland hd=cartoonito
+1_0_19_6_2E18_B0_820000_0_0_0         |  Casablanca                                       |  6_2E18_B0_820000=--------                               |  casablanca=radiocasablanca
 1_0_2_36_2E18_B0_820000_0_0_0         |  Casablanca                                       |  36_2E18_B0_820000=--------                              |  casablanca=radiocasablanca
 1_0_2_6D7_3138_13E_820000_0_0_0       |  Chaine 1                                         |  6D7_3138_13E_820000=--------                            |  chaine 1=radioalgeriennechaine1
 1_0_2_6AF_3138_13E_820000_0_0_0       |  Chaine 2                                         |  6AF_3138_13E_820000=--------                            |  chaine 2=radioalgeriennechaine2
@@ -530,9 +530,9 @@
 1_0_1F_2BC9_40C_1_C00000_0_0_0        |  Cuatro                                           |  2BC9_40C_1_C00000=--------                              |  cuatro=cuatro
 1_0_19_1647_42C_1_C00000_0_0_0        |  Cubavision Internacional                         |  1647_42C_1_C00000=--------                              |  cubavision internacional=cubavisioninternacional
 1_0_16_13B2_2710_D5_820000_0_0_0      |  Current Time                                     |  13B2_2710_D5_820000=--------                            |  current time=nastoyashcheyevremya
-1_0_A_425A_3DB8_13E_820000_0_0_0      |  Cusano Napoli                                    |  425A_3DB8_13E_820000=--------                           |  cusano napoli=radiocusanocampus
-1_0_A_4259_3DB8_13E_820000_0_0_0      |  Cusano Palermo                                   |  4259_3DB8_13E_820000=--------                           |  cusano palermo=radiocusanocampus
-1_0_A_425B_3DB8_13E_820000_0_0_0      |  Cusano Salerno                                   |  425B_3DB8_13E_820000=--------                           |  cusano salerno=radiocusanocampus
+1_0_2_425A_3DB8_13E_820000_0_0_0      |  Cusano Napoli                                    |  425A_3DB8_13E_820000=--------                           |  cusano napoli=radiocusanocampus
+1_0_2_4259_3DB8_13E_820000_0_0_0      |  Cusano Palermo                                   |  4259_3DB8_13E_820000=--------                           |  cusano palermo=radiocusanocampus
+1_0_2_425B_3DB8_13E_820000_0_0_0      |  Cusano Salerno                                   |  425B_3DB8_13E_820000=--------                           |  cusano salerno=radiocusanocampus
 1_0_A_28CE_40F_1_C00000_0_0_0         |  DASDING vom SWR                                  |  28CE_40F_1_C00000=--------                              |  dasding vom swr=swrdasding
 1_0_A_28E5_425_1_C00000_0_0_0         |  DASDING vom hr                                   |  28E5_425_1_C00000=--------                              |  dasding vom hr=hrdasding
 1_0_1_118F_2AF8_13E_820000_0_0_0      |  DATA                                             |  118F_2AF8_13E_820000=--------                           |  data=--------
@@ -552,8 +552,6 @@
 1_0_1_77C0_40A_1_C00000_0_0_0         |  DAZN 4                                           |  77C0_40A_1_C00000=--------                              |  dazn 4=dazn4
 1_0_1_7732_416_1_C00000_0_0_0         |  DAZN F1                                          |  7732_416_1_C00000=--------                              |  dazn f1=movistardaznf1
 1_0_19_7531_426_1_C00000_0_0_0        |  DAZN F1 HD                                       |  7531_426_1_C00000=--------                              |  dazn f1 hd=movistardaznf1
-1_0_1_76C9_40E_1_C00000_0_0_0         |  DAZN LALIGA                                      |  76C9_40E_1_C00000=--------                              |  dazn laliga=daznlaliga
-1_0_1_7691_41E_1_C00000_0_0_0         |  DAZN LALIGA 2                                    |  7691_41E_1_C00000=--------                              |  dazn laliga 2=daznlaliga2
 1_0_19_749D_41C_1_C00000_0_0_0        |  DAZN LALIGA 2 HD                                 |  749D_41C_1_C00000=--------                              |  dazn laliga 2 hd=daznlaliga2
 1_0_19_7534_426_1_C00000_0_0_0        |  DAZN LALIGA HD                                   |  7534_426_1_C00000=--------                              |  dazn laliga hd=daznlaliga
 1_0_1_7827_428_1_C00000_0_0_0         |  DAZNBaloncesto                                   |  7827_428_1_C00000=--------                              |  daznbaloncesto=daznbaloncesto
@@ -637,12 +635,12 @@
 1_0_19_145_2648_D5_820000_0_0_0       |  Diema Sport 3 HD                                 |  145_2648_D5_820000=--------                             |  diema sport 3 hd=diemasport3hd
 1_0_19_130_2648_D5_820000_0_0_0       |  Diema Sport HD                                   |  130_2648_D5_820000=--------                             |  diema sport hd=diemasporthd
 1_0_16_4236_2F44_13E_820000_0_0_0     |  Dim TV                                           |  4236_2F44_13E_820000=--------                           |  dim tv=dim
-1_0_A_2E1_1B58_13E_820000_0_0_0       |  DimSuono Roma                                    |  2E1_1B58_13E_820000=--------                            |  dimsuono roma=dimensionesuonoroma
-1_0_A_2FE_1B58_13E_820000_0_0_0       |  DimSuono Soft MI                                 |  2FE_1B58_13E_820000=--------                            |  dimsuono soft mi=dimensionesuonosoft
-1_0_A_2FF_1B58_13E_820000_0_0_0       |  DimSuono Soft RM                                 |  2FF_1B58_13E_820000=--------                            |  dimsuono soft rm=dimensionesuonosoft
+1_0_2_2E1_1B58_13E_820000_0_0_0       |  DimSuono Roma                                    |  2E1_1B58_13E_820000=--------                            |  dimsuono roma=dimensionesuonoroma
+1_0_2_2FE_1B58_13E_820000_0_0_0       |  DimSuono Soft MI                                 |  2FE_1B58_13E_820000=--------                            |  dimsuono soft mi=dimensionesuonosoft
+1_0_2_2FF_1B58_13E_820000_0_0_0       |  DimSuono Soft RM                                 |  2FF_1B58_13E_820000=--------                            |  dimsuono soft rm=dimensionesuonosoft
 1_0_1_1C8C_1CE8_71_820000_0_0_0       |  Disco Polo Music                                 |  1C8C_1CE8_71_820000=--------                            |  disco polo music=discopolomusic
 1_0_1_1C8E_1CE8_71_820000_0_0_0       |  Disco Polo Music                                 |  1C8E_1CE8_71_820000=--------                            |  disco polo music=discopolomusic
-1_0_A_300_1B58_13E_820000_0_0_0       |  Discoradio                                       |  300_1B58_13E_820000=--------                            |  discoradio=discoradio
+1_0_2_300_1B58_13E_820000_0_0_0       |  Discoradio                                       |  300_1B58_13E_820000=--------                            |  discoradio=discoradio
 1_0_16_13B3_2710_D5_820000_0_0_0      |  Discovery Channel                                |  13B3_2710_D5_820000=--------                            |  discovery channel=discoverychannel
 1_0_1_15F_1C84_13E_820000_0_0_0       |  Discovery HD                                     |  15F_1C84_13E_820000=discoverychannelhd                  |  discovery hd=discoverychannel-clivebesle
 1_0_19_3B6C_12C_13E_820000_0_0_0      |  Discovery Italy HD                               |  3B6C_12C_13E_820000=--------                            |  discovery italy hd=discoverychannel
@@ -682,7 +680,6 @@
 1_0_19_1_4321_EB_822B2C_0_0_0         |  EBU 3 ENC                                        |  1_4321_EB_822B2C=--------                               |  ebu 3 enc=eurovision
 1_0_1_6DC_3138_13E_820000_0_0_0       |  EDM Events                                       |  6DC_3138_13E_820000=--------                            |  edm events=--------
 1_0_1_7889_414_1_C00000_0_0_0         |  ENERGY                                           |  7889_414_1_C00000=--------                              |  energy=energy
-1_0_2_C_2580_D5_820000_0_0_0          |  ENERGY                                           |  C_2580_D5_820000=radionrjenergy-busohetheg              |  energy=energy
 1_0_2_35_2580_D5_820000_0_0_0         |  ENERGY 2                                         |  35_2580_D5_820000=--------                              |  energy 2=radionrjenergy-busohetheg
 1_0_2_36_2580_D5_820000_0_0_0         |  ENERGY 3                                         |  36_2580_D5_820000=--------                              |  energy 3=radionrjenergy-busohetheg
 1_0_1_3F4_251C_D5_820000_0_0_0        |  EON                                              |  3F4_251C_D5_820000=--------                             |  eon=--------
@@ -834,8 +831,8 @@
 1_0_1_1FA7_19C8_FBFF_820000_0_0_0     |  Fox News                                         |  1FA7_19C8_FBFF_820000=--------                          |  fox news=foxnews
 1_0_1_1AFA_3FE_1_C00000_0_0_0         |  France 24 (en Anglais)                           |  1AFA_3FE_1_C00000=--------                              |  france 24 (en anglais)=france24
 1_0_1_1AF9_3FE_1_C00000_0_0_0         |  France 24 (en Francais)                          |  1AF9_3FE_1_C00000=--------                              |  france 24 (en francais)=france24
-1_0_19_327_3BC4_13E_820000_0_0_0      |  France 24 HD (en Francais)                       |  327_3BC4_13E_820000=--------                            |  france 24 hd (en francais)=france24
-1_0_19_328_3BC4_13E_820000_0_0_0      |  France 24 HD (in English)                        |  328_3BC4_13E_820000=--------                            |  france 24 hd (in english)=france24
+1_0_19_327_3BC4_1_820000_0_0_0        |  France 24 HD (en Francais)                       |  327_3BC4_1_820000=--------                              |  france 24 hd (en francais)=france24
+1_0_19_328_3BC4_1_820000_0_0_0        |  France 24 HD (in English)                        |  328_3BC4_1_820000=--------                              |  france 24 hd (in english)=france24
 1_0_19_16B1_3FF_1_C00000_0_0_0        |  Franken Plus HD                                  |  16B1_3FF_1_C00000=--------                              |  franken plus hd=frankenplus
 1_0_2_48_2580_D5_820000_0_0_0         |  Fresh K                                          |  48_2580_D5_820000=--------                              |  fresh k=radiofresh
 1_0_A_28F9_425_1_C00000_0_0_0         |  Fritz                                            |  28F9_425_1_C00000=--------                              |  fritz=rbbfritz
@@ -976,7 +973,7 @@
 1_0_19_67_1644_13E_820000_0_0_0       |  Kabelio 3+ Adrenalin                             |  67_1644_13E_820000=--------                             |  kabelio 3+ adrenalin=3plusadrenalin
 1_0_19_69_1644_13E_820000_0_0_0       |  Kabelio 3+ Crime                                 |  69_1644_13E_820000=--------                             |  kabelio 3+ crime=3pluscrime
 1_0_19_68_1644_13E_820000_0_0_0       |  Kabelio 3+ Emotion                               |  68_1644_13E_820000=--------                             |  kabelio 3+ emotion=3plusemotion
-1_0_1_8A_1644_13E_820000_0_0_0        |  Kabelio 3+ Family                                |  8A_1644_13E_820000=--------                             |  kabelio 3+ family=--------
+1_0_1_8A_1644_13E_820000_0_0_0        |  Kabelio 3+ Family                                |  8A_1644_13E_820000=--------                             |  kabelio 3+ family=3plusfamily
 1_0_19_FD_2C24_13E_820000_0_0_0       |  Kabelio 3+ Focus                                 |  FD_2C24_13E_820000=--------                             |  kabelio 3+ focus=3plusfocus
 1_0_19_65_1644_13E_820000_0_0_0       |  Kabelio 3+ Movies                                |  65_1644_13E_820000=--------                             |  kabelio 3+ movies=3plusmovies
 1_0_19_66_1644_13E_820000_0_0_0       |  Kabelio 3+ Series                                |  66_1644_13E_820000=--------                             |  kabelio 3+ series=3plusseries
@@ -1055,7 +1052,6 @@
 1_0_1_7830_428_1_C00000_0_0_0         |  LALIGA TV BAR 4                                  |  7830_428_1_C00000=--------                              |  laliga tv bar 4=--------
 1_0_1_772B_416_1_C00000_0_0_0         |  LALIGA TV BAR 5                                  |  772B_416_1_C00000=--------                              |  laliga tv bar 5=--------
 1_0_19_749B_41C_1_C00000_0_0_0        |  LALIGA TV HYPERMOTION                            |  749B_41C_1_C00000=--------                              |  laliga tv hypermotion=laligatvhypermotion
-1_0_1_7825_428_1_C00000_0_0_0         |  LALIGA TV HYPERMOTION                            |  7825_428_1_C00000=--------                              |  laliga tv hypermotion=laligatvhypermotion
 1_0_1_7831_428_1_C00000_0_0_0         |  LALIGA TV HYPERMOTION 2                          |  7831_428_1_C00000=--------                              |  laliga tv hypermotion 2=laligatvhypermotion2
 1_0_1_782A_428_1_C00000_0_0_0         |  LALIGA TV HYPERMOTION 3                          |  782A_428_1_C00000=--------                              |  laliga tv hypermotion 3=laligatvhypermotion3
 1_0_19_2331_442_1_C00000_0_0_0        |  LCI                                              |  2331_442_1_C00000=--------                              |  lci=lci
@@ -1074,8 +1070,8 @@
 1_0_1F_378C_44C_13E_820000_0_0_0      |  La Trois                                         |  378C_44C_13E_820000=--------                            |  la trois=rtbflatrois
 1_0_1_378E_44C_13E_820000_0_0_0       |  La Une HD                                        |  378E_44C_13E_820000=--------                            |  la une hd=rtbflaune
 1_0_19_7F_4B0_110_820000_0_0_0        |  La5 HD                                           |  7F_4B0_110_820000=--------                              |  la5 hd=la5hd
+1_0_19_A_2E18_B0_820000_0_0_0         |  Laayoune                                         |  A_2E18_B0_820000=--------                               |  laayoune=radiolaayoune
 1_0_2_5A_2E18_B0_820000_0_0_0         |  Laayoune                                         |  5A_2E18_B0_820000=--------                              |  laayoune=radiolaayoune
-1_0_19_2_2E18_B0_820000_0_0_0         |  Laayoune TV HD                                   |  2_2E18_B0_820000=--------                               |  laayoune tv hd=laayounehd
 1_0_19_394_2134_13E_820000_0_0_0      |  Libya ALWatnieh                                  |  394_2134_13E_820000=--------                            |  libya alwatnieh=libyaalwatanya
 1_0_1_16AD_3FF_1_C00000_0_0_0         |  Lokal-TV-Portal HD                               |  16AD_3FF_1_C00000=--------                              |  lokal-tv-portal hd=lokaltv
 1_0_16_13A5_2710_D5_820000_0_0_0      |  Love Nature                                      |  13A5_2710_D5_820000=--------                            |  love nature=lovenature
@@ -1084,7 +1080,6 @@
 1_0_2_E45_1C20_13E_820000_0_0_0       |  M DUE O                                          |  E45_1C20_13E_820000=--------                            |  m due o=m2o
 1_0_1_7729_416_1_C00000_0_0_0         |  M+ ACCIÓN                                        |  7729_416_1_C00000=--------                              |  m+ acción=--------
 1_0_19_7509_420_1_C00000_0_0_0        |  M+ ACCIÓN HD                                     |  7509_420_1_C00000=--------                              |  m+ acción hd=--------
-1_0_1_77C6_40A_1_C00000_0_0_0         |  M+ CLÁSICOS                                      |  77C6_40A_1_C00000=--------                              |  m+ clásicos=--------
 1_0_19_785E_3F8_1_C00000_0_0_0        |  M+ CLÁSICOS HD                                   |  785E_3F8_1_C00000=--------                              |  m+ clásicos hd=--------
 1_0_1_746D_3F0_1_C00000_0_0_0         |  M+ COMEDIA                                       |  746D_3F0_1_C00000=--------                              |  m+ comedia=movistarcomedia
 1_0_1_7739_416_1_C00000_0_0_0         |  M+ COMEDIA                                       |  7739_416_1_C00000=--------                              |  m+ comedia=movistarcomedia
@@ -1093,7 +1088,6 @@
 1_0_1_7733_416_1_C00000_0_0_0         |  M+ DRAMA                                         |  7733_416_1_C00000=--------                              |  m+ drama=movistardrama
 1_0_1_7734_416_1_C00000_0_0_0         |  M+ DRAMA DUPLI.                                  |  7734_416_1_C00000=--------                              |  m+ drama dupli.=--------
 1_0_19_750B_420_1_C00000_0_0_0        |  M+ DRAMA HD                                      |  750B_420_1_C00000=--------                              |  m+ drama hd=movistardrama
-1_0_1_760E_3F6_1_C00000_0_0_0         |  M+ Documentales                                  |  760E_3F6_1_C00000=--------                              |  m+ documentales=movistardocumentales
 1_0_1_76C0_40E_1_C00000_0_0_0         |  M+ ESTRENOS                                      |  76C0_40E_1_C00000=--------                              |  m+ estrenos=movistarestrenos
 1_0_19_7539_426_1_C00000_0_0_0        |  M+ ESTRENOS HD                                   |  7539_426_1_C00000=--------                              |  m+ estrenos hd=movistarestrenos
 1_0_1_7789_424_1_C00000_0_0_0         |  M+ GOLF                                          |  7789_424_1_C00000=--------                              |  m+ golf=movistargolf
@@ -1101,12 +1095,8 @@
 1_0_19_7853_3F8_1_C00000_0_0_0        |  M+ GOLF HD                                       |  7853_3F8_1_C00000=--------                              |  m+ golf hd=movistargolf
 1_0_1_76CA_40E_1_C00000_0_0_0         |  M+ HITS                                          |  76CA_40E_1_C00000=--------                              |  m+ hits=movistarhits
 1_0_19_7859_3F8_1_C00000_0_0_0        |  M+ HITS HD                                       |  7859_3F8_1_C00000=--------                              |  m+ hits hd=movistarhits
-1_0_1_76CF_40E_1_C00000_0_0_0         |  M+ Indie                                         |  76CF_40E_1_C00000=--------                              |  m+ indie=movistarindie
 1_0_19_7533_426_1_C00000_0_0_0        |  M+ Indie HD                                      |  7533_426_1_C00000=--------                              |  m+ indie hd=movistarindie
-1_0_1_7797_424_1_C00000_0_0_0         |  M+ LALIGA                                        |  7797_424_1_C00000=--------                              |  m+ laliga=movistarlaliga
-1_0_1_769D_41E_1_C00000_0_0_0         |  M+ LALIGA 2                                      |  769D_41E_1_C00000=--------                              |  m+ laliga 2=movistarlaliga2
 1_0_19_750D_420_1_C00000_0_0_0        |  M+ LALIGA 2 HD                                   |  750D_420_1_C00000=--------                              |  m+ laliga 2 hd=movistarlaliga2
-1_0_1_77BD_40A_1_C00000_0_0_0         |  M+ LALIGA 3                                      |  77BD_40A_1_C00000=--------                              |  m+ laliga 3=movistarlaliga3
 1_0_19_74A3_41C_1_C00000_0_0_0        |  M+ LALIGA 3 HD                                   |  74A3_41C_1_C00000=--------                              |  m+ laliga 3 hd=movistarlaliga3
 1_0_1_7892_414_1_C00000_0_0_0         |  M+ LALIGA 4                                      |  7892_414_1_C00000=--------                              |  m+ laliga 4=movistarlaliga4
 1_0_19_750F_420_1_C00000_0_0_0        |  M+ LALIGA HD                                     |  750F_420_1_C00000=--------                              |  m+ laliga hd=movistarlaliga
@@ -1116,12 +1106,10 @@
 1_0_19_750C_420_1_C00000_0_0_0        |  M+ Originales HD                                 |  750C_420_1_C00000=--------                              |  m+ originales hd=movistaroriginales
 1_0_1_7696_41E_1_C00000_0_0_0         |  M+ THRILLER                                      |  7696_41E_1_C00000=--------                              |  m+ thriller=--------
 1_0_19_74A8_41C_1_C00000_0_0_0        |  M+ VAMOS 2 HD                                    |  74A8_41C_1_C00000=--------                              |  m+ vamos 2 hd=movistarvamos2
-1_0_1_75FA_3F6_1_C00000_0_0_0         |  M+ VAMOS 3                                       |  75FA_3F6_1_C00000=--------                              |  m+ vamos 3=movistarvamos3
 1_0_19_7857_3F8_1_C00000_0_0_0        |  M+ VAMOS 3 HD                                    |  7857_3F8_1_C00000=--------                              |  m+ vamos 3 hd=movistarvamos3
 1_0_1_778E_424_1_C00000_0_0_0         |  M+ VAMOS BAR                                     |  778E_424_1_C00000=--------                              |  m+ vamos bar=movistarvamos
 1_0_19_7508_420_1_C00000_0_0_0        |  M+ VAMOSHD                                       |  7508_420_1_C00000=--------                              |  m+ vamoshd=movistarvamos
 1_0_19_750A_420_1_C00000_0_0_0        |  M+ VAMOSHD                                       |  750A_420_1_C00000=--------                              |  m+ vamoshd=movistarvamos
-1_0_1_768E_41E_1_C00000_0_0_0         |  M+Baloncesto                                     |  768E_41E_1_C00000=--------                              |  m+baloncesto=movistarbaloncesto
 1_0_1_756B_412_1_C00000_0_0_0         |  M+Baloncesto2                                    |  756B_412_1_C00000=--------                              |  m+baloncesto2=movistarbaloncesto2
 1_0_1_7893_414_1_C00000_0_0_0         |  M+Baloncesto3                                    |  7893_414_1_C00000=--------                              |  m+baloncesto3=movistarbaloncesto3
 1_0_1_782D_428_1_C00000_0_0_0         |  M+Baloncesto4                                    |  782D_428_1_C00000=--------                              |  m+baloncesto4=movistarbaloncesto
@@ -1312,7 +1300,6 @@
 1_0_1_75F9_3F6_1_C00000_0_0_0         |  NOVA                                             |  75F9_3F6_1_C00000=--------                              |  nova=nova
 1_0_2_1DCE_434_1_C00000_0_0_0         |  NOVA                                             |  1DCE_434_1_C00000=--------                              |  nova=nova
 1_0_19_34_2580_D5_820000_0_0_0        |  NOVA HD                                          |  34_2580_D5_820000=--------                              |  nova hd=novahd-duslelaslu
-1_0_19_5_2580_D5_820000_0_0_0         |  NOVA HD                                          |  5_2580_D5_820000=novatvhd                               |  nova hd=novahd-duslelaslu
 1_0_1_171_1C84_13E_820000_0_0_0       |  NOVALIFE Cy                                      |  171_1C84_13E_820000=--------                            |  novalife cy=novalife
 1_0_1_170_1C84_13E_820000_0_0_0       |  NOVALIFE HD                                      |  170_1C84_13E_820000=--------                            |  novalife hd=novalife
 1_0_19_20D7_43C_1_C00000_0_0_0        |  NOVELAS+                                         |  20D7_43C_1_C00000=--------                              |  novelas+=novelasplus
@@ -1407,7 +1394,7 @@
 1_0_1_1A8_1518_13E_820000_0_0_0       |  Novasportsextra2HD Cy                            |  1A8_1518_13E_820000=--------                            |  novasportsextra2hd cy=novasportsextra2
 1_0_1_17D_1C84_13E_820000_0_0_0       |  Novasportsextra3HD                               |  17D_1C84_13E_820000=--------                            |  novasportsextra3hd=novasportsextra3
 1_0_1_178_1C84_13E_820000_0_0_0       |  Novasportsextra3HD Cy                            |  178_1C84_13E_820000=--------                            |  novasportsextra3hd cy=novasportsextra3
-1_0_1_3C8E_1BBC_13E_820000_0_0_0      |  NovasummerHD                                     |  3C8E_1BBC_13E_820000=--------                           |  novasummerhd=novasummer
+1_0_1_3C8E_1BBC_13E_820000_0_0_0      |  NovastarsHD                                      |  3C8E_1BBC_13E_820000=--------                           |  novastarshd=novastars
 1_0_19_10E3_3E8_13E_820000_0_0_0      |  Nove HD                                          |  10E3_3E8_13E_820000=--------                            |  nove hd=nove
 1_0_1_4240_3DB8_13E_820000_0_0_0      |  Novela Tv                                        |  4240_3DB8_13E_820000=--------                           |  novela tv=novelatv
 1_0_1_423F_3DB8_13E_820000_0_0_0      |  Novela Tv V1                                     |  423F_3DB8_13E_820000=--------                           |  novela tv v1=novelatv
@@ -1471,6 +1458,7 @@
 1_0_1_75C6_422_1_C00000_0_0_0         |  PORTADA                                          |  75C6_422_1_C00000=--------                              |  portada=movistarplus
 1_0_1_3D78_2C88_13E_820000_0_0_0      |  POWER TV                                         |  3D78_2C88_13E_820000=--------                           |  power tv=powertv-lichoridas
 1_0_1_29_2580_D5_820000_0_0_0         |  PPTV                                             |  29_2580_D5_820000=--------                              |  pptv=plovdivskapravoslavna
+1_0_2_9_2580_D5_820000_0_0_0          |  PPTV                                             |  9_2580_D5_820000=radio1                                 |  pptv=plovdivskapravoslavna
 1_0_1_2AB9_1838_FBFF_820000_0_0_0     |  PPV Bundle                                       |  2AB9_1838_FBFF_820000=--------                          |  ppv bundle=--------
 1_0_1_2ABB_1838_FBFF_820000_0_0_0     |  PPV Bundle2                                      |  2ABB_1838_FBFF_820000=--------                          |  ppv bundle2=--------
 1_0_1_3E30_2EE0_13E_820000_0_0_0      |  PPV HD                                           |  3E30_2EE0_13E_820000=--------                           |  ppv hd=--------
@@ -1582,17 +1570,15 @@
 1_0_19_526F_41D_1_C00000_0_0_0        |  QVC HD                                           |  526F_41D_1_C00000=--------                              |  qvc hd=qvc
 1_0_19_2779_409_1_C00000_0_0_0        |  QVC STYLE HD                                     |  2779_409_1_C00000=--------                              |  qvc style hd=qvcstyle
 1_0_19_1580_41F_1_C00000_0_0_0        |  QVC ZWEI HD                                      |  1580_41F_1_C00000=--------                              |  qvc zwei hd=qvczweihd
-1_0_1_31E_3BC4_13E_820000_0_0_0       |  Qatar TV HD                                      |  31E_3BC4_13E_820000=--------                            |  qatar tv hd=qatartv
+1_0_1_31E_3BC4_1_820000_0_0_0         |  Qatar TV HD                                      |  31E_3BC4_1_820000=--------                              |  qatar tv hd=qatartv
 1_0_2_604_1F4_FC_820000_0_0_0         |  R Radio                                          |  604_1F4_FC_820000=--------                              |  r radio=rudaw
 1_0_2_1C52_1C20_13E_820000_0_0_0      |  R Tunisie Nationale                              |  1C52_1C20_13E_820000=--------                           |  r tunisie nationale=radiotunisienationale
 1_0_2_1C53_1C20_13E_820000_0_0_0      |  R Tunisie internatio                             |  1C53_1C20_13E_820000=--------                           |  r tunisie internatio=rtci
-1_0_A_2E4_1B58_13E_820000_0_0_0       |  R. Italia S.m.i.                                 |  2E4_1B58_13E_820000=--------                            |  r. italia s.m.i.=--------
+1_0_2_2E4_1B58_13E_820000_0_0_0       |  R. Italia S.m.i.                                 |  2E4_1B58_13E_820000=--------                            |  r. italia s.m.i.=--------
 1_0_2_1C72_1C20_13E_820000_0_0_0      |  R.BuonConsiglio                                  |  1C72_1C20_13E_820000=--------                           |  r.buonconsiglio=radiobuonconsiglio
 1_0_2_E3D_1C20_13E_820000_0_0_0       |  R.ONDA D'URTO                                    |  E3D_1C20_13E_820000=--------                            |  r.onda d'urto=radioondadurto
 1_0_19_3400_3ED_1_C00000_0_0_0        |  R9 Oesterreich HD                                |  3400_3ED_1_C00000=--------                              |  r9 oesterreich hd=r9oesterreich
-1_0_2_9_2580_D5_820000_0_0_0          |  RADIO 1                                          |  9_2580_D5_820000=radio1                                 |  radio 1=rne
 1_0_2_E_2580_D5_820000_0_0_0          |  RADIO 1 ROCK                                     |  E_2580_D5_820000=--------                               |  radio 1 rock=radio1rock
-1_0_2_B_2580_D5_820000_0_0_0          |  RADIO CITY                                       |  B_2580_D5_820000=--------                               |  radio city=city
 1_0_2_23CC_446_1_C00000_0_0_0         |  RADIO CLASSIQUE                                  |  23CC_446_1_C00000=--------                              |  radio classique=radioclassique
 1_0_2_1DCF_434_1_C00000_0_0_0         |  RADIO FG                                         |  1DCF_434_1_C00000=--------                              |  radio fg=fg
 1_0_2_E2E_1C20_13E_820000_0_0_0       |  RADIO FRECCIA                                    |  E2E_1C20_13E_820000=--------                            |  radio freccia=radiofreccia
@@ -1606,8 +1592,8 @@
 1_0_19_204_384_13E_820000_0_0_0       |  RADIO ZETA HD                                    |  204_384_13E_820000=--------                             |  radio zeta hd=zeta
 1_0_19_203_384_13E_820000_0_0_0       |  RADIOFRECCIA HD                                  |  203_384_13E_820000=--------                             |  radiofreccia hd=radiofreccia
 1_0_19_51_1770_BE_820000_0_0_0        |  RADIONORBA TV                                    |  51_1770_BE_820000=--------                              |  radionorba tv=radionorbatv
-1_0_A_2CA_1B58_13E_820000_0_0_0       |  RDP Int                                          |  2CA_1B58_13E_820000=--------                            |  rdp int=rdpinternacional
-1_0_A_2E0_1B58_13E_820000_0_0_0       |  RDS                                              |  2E0_1B58_13E_820000=--------                            |  rds=rds
+1_0_2_2CA_1B58_13E_820000_0_0_0       |  RDP Int                                          |  2CA_1B58_13E_820000=--------                            |  rdp int=rdpinternacional
+1_0_2_2E0_1B58_13E_820000_0_0_0       |  RDS                                              |  2E0_1B58_13E_820000=--------                            |  rds=rds
 1_0_2_1360_33F4_13E_820000_0_0_0      |  RDS Relax                                        |  1360_33F4_13E_820000=--------                           |  rds relax=rdsrelax
 1_0_1_4251_3DB8_13E_820000_0_0_0      |  RDS Social TV                                    |  4251_3DB8_13E_820000=--------                           |  rds social tv=rdssocialtv
 1_0_1_424F_3DB8_13E_820000_0_0_0      |  RDS Social TV 4K test                            |  424F_3DB8_13E_820000=--------                           |  rds social tv 4k test=rdssocialtv
@@ -1708,7 +1694,7 @@
 1_0_1_4246_3DB8_13E_820000_0_0_0      |  Radio Italia Live                                |  4246_3DB8_13E_820000=--------                           |  radio italia live=radioitalialive
 1_0_1_4242_3DB8_13E_820000_0_0_0      |  Radio Italia Tv HD                               |  4242_3DB8_13E_820000=--------                           |  radio italia tv hd=radioitalia
 1_0_1_6DB_3138_13E_820000_0_0_0       |  Radio Jahani                                     |  6DB_3138_13E_820000=--------                            |  radio jahani=radiojahani
-1_0_A_2E6_1B58_13E_820000_0_0_0       |  Radio Kiss Kiss                                  |  2E6_1B58_13E_820000=--------                            |  radio kiss kiss=radiokisskiss
+1_0_2_2E6_1B58_13E_820000_0_0_0       |  Radio Kiss Kiss                                  |  2E6_1B58_13E_820000=--------                            |  radio kiss kiss=radiokisskiss
 1_0_1_4250_3DB8_13E_820000_0_0_0      |  Radio Kiss Kiss Tv                               |  4250_3DB8_13E_820000=--------                           |  radio kiss kiss tv=kisskiss
 1_0_2_3F_2580_D5_820000_0_0_0         |  Radio Magic FM                                   |  3F_2580_D5_820000=--------                              |  radio magic fm=magicfm-busohetheg
 1_0_2_135D_33F4_13E_820000_0_0_0      |  Radio Margherita                                 |  135D_33F4_13E_820000=--------                           |  radio margherita=radiomargherita
@@ -1722,11 +1708,11 @@
 1_0_2_7A79_410_1_C00000_0_0_0         |  Radio Naiz                                       |  7A79_410_1_C00000=--------                              |  radio naiz=naiz
 1_0_2_B_2E18_B0_820000_0_0_0          |  Radio Nationale                                  |  B_2E18_B0_820000=--------                               |  radio nationale=idaaalwatania
 1_0_2_4B_2580_D5_820000_0_0_0         |  Radio Nova K                                     |  4B_2580_D5_820000=--------                              |  radio nova k=novanews
-1_0_A_4255_3DB8_13E_820000_0_0_0      |  Radio Number One                                 |  4255_3DB8_13E_820000=--------                           |  radio number one=radionumberone
+1_0_2_4255_3DB8_13E_820000_0_0_0      |  Radio Number One                                 |  4255_3DB8_13E_820000=--------                           |  radio number one=radionumberone
 1_0_2_316F_459_1_C00000_0_0_0         |  Radio Paloma                                     |  316F_459_1_C00000=--------                              |  radio paloma=radiopaloma
 1_0_2_1202_2B5C_13E_820000_0_0_0      |  Radio Payam                                      |  1202_2B5C_13E_820000=--------                           |  radio payam=radiopayamazadi
 1_0_2_65_1770_BE_820000_0_0_0         |  Radio R101                                       |  65_1770_BE_820000=--------                              |  radio r101=r101radio
-1_0_A_2F9_1B58_13E_820000_0_0_0       |  Radio RADICALE                                   |  2F9_1B58_13E_820000=--------                            |  radio radicale=radioradicaleit
+1_0_2_2F9_1B58_13E_820000_0_0_0       |  Radio RADICALE                                   |  2F9_1B58_13E_820000=--------                            |  radio radicale=radioradicaleit
 1_0_2_434A_300C_13E_820000_0_0_0      |  Radio RTR                                        |  434A_300C_13E_820000=--------                           |  radio rtr=radiortr
 1_0_2_CA_2FA8_13E_820000_0_0_0        |  Radio SAKHAROV                                   |  CA_2FA8_13E_820000=--------                             |  radio sakharov=radiosakharov
 1_0_2_1C57_1C20_13E_820000_0_0_0      |  Radio San Marino                                 |  1C57_1C20_13E_820000=--------                           |  radio san marino=radiosanmarino
@@ -1883,6 +1869,7 @@
 1_0_1_7569_412_1_C00000_0_0_0         |  STAR Channel                                     |  7569_412_1_C00000=--------                              |  star channel=starchannel
 1_0_1_16_2580_D5_820000_0_0_0         |  STAR Crime                                       |  16_2580_D5_820000=--------                              |  star crime=starcrime
 1_0_1_3C91_1BBC_13E_820000_0_0_0      |  STAR HD                                          |  3C91_1BBC_13E_820000=--------                           |  star hd=starhd
+1_0_19_5_2580_D5_820000_0_0_0         |  STAR Life                                        |  5_2580_D5_820000=novatvhd                               |  star life=starlife
 1_0_1_15_2580_D5_820000_0_0_0         |  STAR Life                                        |  15_2580_D5_820000=--------                              |  star life=starlife
 1_0_1_427F_2BC0_13E_820000_0_0_0      |  STARS.TV                                         |  427F_2BC0_13E_820000=--------                           |  stars.tv=starstv
 1_0_1_2333_2328_13E_820000_0_0_0      |  STERK TV HD                                      |  2333_2328_13E_820000=--------                           |  sterk tv hd=sterk
@@ -2087,7 +2074,7 @@
 1_0_1_33AB_3390_71_820000_0_0_0       |  Super Polsat HD                                  |  33AB_3390_71_820000=--------                            |  super polsat hd=superpolsat
 1_0_1_33BB_3390_71_820000_0_0_0       |  Super Polsat HD                                  |  33BB_3390_71_820000=--------                            |  super polsat hd=superpolsat
 1_0_16_95_251C_D5_820000_0_0_0        |  Super Toons                                      |  95_251C_D5_820000=--------                              |  super toons=supertoons
-1_0_16_4233_2F44_13E_820000_0_0_0     |  Super!                                           |  4233_2F44_13E_820000=--------                           |  super!=deasuper
+1_0_1_4233_2F44_13E_820000_0_0_0      |  Super!                                           |  4233_2F44_13E_820000=--------                           |  super!=deasuper
 1_0_19_2C29_15E0_FBFF_820000_0_0_0    |  SuperTennis HD                                   |  2C29_15E0_FBFF_820000=--------                          |  supertennis hd=supertennis
 1_0_19_F72_2198_FBFF_820000_0_0_0     |  SuperTennis HD                                   |  F72_2198_FBFF_820000=--------                           |  supertennis hd=supertennis
 1_0_2_4352_300C_13E_820000_0_0_0      |  Swiss Classic                                    |  4352_300C_13E_820000=--------                           |  swiss classic=radioswissclassic
@@ -2118,18 +2105,29 @@
 1_0_1_75FF_3F6_1_C00000_0_0_0         |  TEST AXN                                         |  75FF_3F6_1_C00000=--------                              |  test axn=--------
 1_0_19_78B8_3EC_1_C00000_0_0_0        |  TEST CAZAyPESCA HD.                              |  78B8_3EC_1_C00000=--------                              |  test cazaypesca hd.=--------
 1_0_1_760B_3F6_1_C00000_0_0_0         |  TEST COMEDIA                                     |  760B_3F6_1_C00000=--------                              |  test comedia=--------
+1_0_1_76C9_40E_1_C00000_0_0_0         |  TEST DAZN LALIGA                                 |  76C9_40E_1_C00000=--------                              |  test dazn laliga=--------
+1_0_1_7691_41E_1_C00000_0_0_0         |  TEST DAZN LALIGA 2                               |  7691_41E_1_C00000=--------                              |  test dazn laliga 2=--------
 1_0_1_7604_3F6_1_C00000_0_0_0         |  TEST DRAMA                                       |  7604_3F6_1_C00000=--------                              |  test drama=--------
 1_0_1_74A0_41C_1_C00000_0_0_0         |  TEST DZ5.                                        |  74A0_41C_1_C00000=--------                              |  test dz5.=--------
 1_0_1_7606_3F6_1_C00000_0_0_0         |  TEST Disney Ch                                   |  7606_3F6_1_C00000=--------                              |  test disney ch=--------
 1_0_1_76A7_41E_1_C00000_0_0_0         |  TEST F1                                          |  76A7_41E_1_C00000=--------                              |  test f1=--------
 1_0_1_746A_3F0_1_C00000_0_0_0         |  TEST IBERALIA TV.                                |  746A_3F0_1_C00000=--------                              |  test iberalia tv.=--------
 1_0_1_7601_3F6_1_C00000_0_0_0         |  TEST LA 2                                        |  7601_3F6_1_C00000=--------                              |  test la 2=--------
+1_0_1_7825_428_1_C00000_0_0_0         |  TEST LALIGA TV HYPERMOTION                       |  7825_428_1_C00000=--------                              |  test laliga tv hypermotion=--------
+1_0_1_77C6_40A_1_C00000_0_0_0         |  TEST M+ CLÁSICOS                                 |  77C6_40A_1_C00000=--------                              |  test m+ clásicos=--------
 1_0_19_78BF_3EC_1_C00000_0_0_0        |  TEST M+ CLÁSICOS HD.                             |  78BF_3EC_1_C00000=--------                              |  test m+ clásicos hd.=--------
+1_0_1_760E_3F6_1_C00000_0_0_0         |  TEST M+ Documentales                             |  760E_3F6_1_C00000=--------                              |  test m+ documentales=--------
 1_0_1_7471_3F0_1_C00000_0_0_0         |  TEST M+ Documentales.                            |  7471_3F0_1_C00000=--------                              |  test m+ documentales.=--------
 1_0_19_78B7_3EC_1_C00000_0_0_0        |  TEST M+ GOLF HD.                                 |  78B7_3EC_1_C00000=--------                              |  test m+ golf hd.=--------
 1_0_19_78B6_3EC_1_C00000_0_0_0        |  TEST M+ HITS HD.                                 |  78B6_3EC_1_C00000=--------                              |  test m+ hits hd.=--------
+1_0_1_76CF_40E_1_C00000_0_0_0         |  TEST M+ Indie                                    |  76CF_40E_1_C00000=--------                              |  test m+ indie=--------
+1_0_1_7797_424_1_C00000_0_0_0         |  TEST M+ LALIGA                                   |  7797_424_1_C00000=--------                              |  test m+ laliga=--------
+1_0_1_769D_41E_1_C00000_0_0_0         |  TEST M+ LALIGA 2                                 |  769D_41E_1_C00000=--------                              |  test m+ laliga 2=--------
+1_0_1_77BD_40A_1_C00000_0_0_0         |  TEST M+ LALIGA 3                                 |  77BD_40A_1_C00000=--------                              |  test m+ laliga 3=--------
+1_0_1_75FA_3F6_1_C00000_0_0_0         |  TEST M+ VAMOS 3                                  |  75FA_3F6_1_C00000=--------                              |  test m+ vamos 3=--------
 1_0_19_78B5_3EC_1_C00000_0_0_0        |  TEST M+ VAMOS 3 HD.                              |  78B5_3EC_1_C00000=--------                              |  test m+ vamos 3 hd.=--------
 1_0_1_7468_3F0_1_C00000_0_0_0         |  TEST M+ VAMOS 3.                                 |  7468_3F0_1_C00000=--------                              |  test m+ vamos 3.=--------
+1_0_1_768E_41E_1_C00000_0_0_0         |  TEST M+Baloncesto                                |  768E_41E_1_C00000=--------                              |  test m+baloncesto=--------
 1_0_19_78C0_3EC_1_C00000_0_0_0        |  TEST M+DEPORTESHD.                               |  78C0_3EC_1_C00000=--------                              |  test m+deporteshd.=--------
 1_0_19_78BE_3EC_1_C00000_0_0_0        |  TEST M+Documentales HD.                          |  78BE_3EC_1_C00000=--------                              |  test m+documentales hd.=--------
 1_0_19_78B4_3EC_1_C00000_0_0_0        |  TEST M+LCAMPEONES.                               |  78B4_3EC_1_C00000=--------                              |  test m+lcampeones.=--------
@@ -2182,9 +2180,9 @@
 1_0_1F_2C8D_41A_1_C00000_0_0_0        |  TRECE                                            |  2C8D_41A_1_C00000=--------                              |  trece=trece
 1_0_1_5B2_170C_13F_820000_0_0_0       |  TREK                                             |  5B2_170C_13F_820000=--------                            |  trek=trek
 1_0_1_421A_3DB8_13E_820000_0_0_0      |  TRM h24                                          |  421A_3DB8_13E_820000=--------                           |  trm h24=trmh24
-1_0_1_31F_3BC4_13E_820000_0_0_0       |  TRT Arabi HD                                     |  31F_3BC4_13E_820000=--------                            |  trt arabi hd=trtarabi
+1_0_1_31F_3BC4_1_820000_0_0_0         |  TRT Arabi HD                                     |  31F_3BC4_1_820000=--------                              |  trt arabi hd=trtarabi
 1_0_1_1B06_3FE_1_C00000_0_0_0         |  TRT WORLD HD                                     |  1B06_3FE_1_C00000=--------                              |  trt world hd=trtworld
-1_0_1_323_3BC4_13E_820000_0_0_0       |  TRT World HD                                     |  323_3BC4_13E_820000=--------                            |  trt world hd=trtworld
+1_0_1_323_3BC4_1_820000_0_0_0         |  TRT World HD                                     |  323_3BC4_1_820000=--------                              |  trt world hd=trtworld
 1_0_2_2280_440_1_C00000_0_0_0         |  TSF JAZZ                                         |  2280_440_1_C00000=--------                              |  tsf jazz=tsfjazz
 1_0_19_3DD7_640_13E_820000_0_0_0      |  TTV HD                                           |  3DD7_640_13E_820000=--------                            |  ttv hd=ttv
 1_0_16_1389_2710_D5_820000_0_0_0      |  TV 1                                             |  1389_2710_D5_820000=tv1-busohetheg                      |  tv 1=--------
@@ -2257,6 +2255,7 @@
 1_0_1_6AC_3138_13E_820000_0_0_0       |  TVR PLUS                                         |  6AC_3138_13E_820000=--------                            |  tvr plus=tvrusplus
 1_0_1_1403_5DC_13E_820000_0_0_0       |  TVS                                              |  1403_5DC_13E_820000=--------                            |  tvs=tvsilesia
 1_0_19_F1_2E18_B0_820000_0_0_0        |  Tamazight HD                                     |  F1_2E18_B0_820000=--------                              |  tamazight hd=tamazighthd
+1_0_19_1_2E18_B0_820000_0_0_0         |  Tanger                                           |  1_2E18_B0_820000=--------                               |  tanger=radiotanger
 1_0_2_B1_2E18_B0_820000_0_0_0         |  Tanger                                           |  B1_2E18_B0_820000=--------                              |  tanger=radiotanger
 1_0_1_13FC_5DC_13E_820000_0_0_0       |  TeenNick                                         |  13FC_5DC_13E_820000=--------                            |  teennick=teennick
 1_0_1_1C8B_457_1_C00000_0_0_0         |  TeleSex TV                                       |  1C8B_457_1_C00000=--------                              |  telesex tv=--------
@@ -2266,12 +2265,14 @@
 1_0_1F_2C8C_41A_1_C00000_0_0_0        |  Teledeporte                                      |  2C8C_41A_1_C00000=--------                              |  teledeporte=tvetdp
 1_0_1F_109C_3EE_1_C00000_0_0_0        |  Telemadrid                                       |  109C_3EE_1_C00000=--------                              |  telemadrid=telemadrid
 1_0_1_1D_2580_D5_820000_0_0_0         |  Telenews                                         |  1D_2580_D5_820000=--------                              |  telenews=telenews
+1_0_2_D_2580_D5_820000_0_0_0          |  Telenews                                         |  D_2580_D5_820000=--------                               |  telenews=telenews
 1_0_19_18F9_3F4_1_C00000_0_0_0        |  Telesur English                                  |  18F9_3F4_1_C00000=--------                              |  telesur english=telesurhd
 1_0_19_7A78_410_1_C00000_0_0_0        |  Telesur English                                  |  7A78_410_1_C00000=--------                              |  telesur english=telesurhd
 1_0_19_30F_1F40_13E_820000_0_0_0      |  Telesur HD                                       |  30F_1F40_13E_820000=--------                            |  telesur hd=telesurhd
 1_0_19_7A49_410_1_C00000_0_0_0        |  Telesur HD                                       |  7A49_410_1_C00000=--------                              |  telesur hd=telesurhd
 1_0_1F_109D_3EE_1_C00000_0_0_0        |  Television Canaria                               |  109D_3EE_1_C00000=--------                              |  television canaria=televisioncanaria
 1_0_1_1A_2580_D5_820000_0_0_0         |  Test                                             |  1A_2580_D5_820000=--------                              |  test=--------
+1_0_2_A_2580_D5_820000_0_0_0          |  Test                                             |  A_2580_D5_820000=--------                               |  test=--------
 1_0_2_45_2580_D5_820000_0_0_0         |  Test Signal                                      |  45_2580_D5_820000=--------                              |  test signal=--------
 1_0_19_4335_300C_13E_820000_0_0_0     |  Test17205                                        |  4335_300C_13E_820000=--------                           |  test17205=srfinfo
 1_0_16_33AF_3EB_1_C00000_0_0_0        |  Test42                                           |  33AF_3EB_1_C00000=--------                              |  test42=--------
@@ -2297,7 +2298,6 @@
 1_0_1_58C_170C_13F_820000_0_0_0       |  USHUAIA                                          |  58C_170C_13F_820000=--------                            |  ushuaia=ushuaiatv
 1_0_19_2459_440_1_C00000_0_0_0        |  USHUAIA TV                                       |  2459_440_1_C00000=--------                              |  ushuaia tv=ushuaiatv
 1_0_19_65_10_85_C00000_0_0_0          |  Universal TV                                     |  65_10_85_C00000=--------                                |  universal tv=universaltv
-1_0_2_D_2580_D5_820000_0_0_0          |  VERONIKA                                         |  D_2580_D5_820000=--------                               |  veronika=radioveronika
 1_0_1_4260_3DB8_13E_820000_0_0_0      |  VIDEOLINA                                        |  4260_3DB8_13E_820000=--------                           |  videolina=videolina
 1_0_19_76_4B0_110_820000_0_0_0        |  VIRGIN RADIO                                     |  76_4B0_110_820000=virginradiotv                         |  virgin radio=virginradio
 1_0_2_52_2580_D5_820000_0_0_0         |  VIVA-ROCK                                        |  52_2580_D5_820000=radiozrock                            |  viva-rock=--------
@@ -2384,7 +2384,6 @@
 1_0_19_2969_45A_1_C00000_0_0_0        |  Xplore HD                                        |  2969_45A_1_C00000=--------                              |  xplore hd=xplore
 1_0_16_13B1_2710_D5_820000_0_0_0      |  Yaban TV                                         |  13B1_2710_D5_820000=--------                            |  yaban tv=yaban
 1_0_2_55_2580_D5_820000_0_0_0         |  Z-Rock                                           |  55_2580_D5_820000=--------                              |  z-rock=radiozrock
-1_0_16_2525_13EF_13E_820000_0_0_0     |  ZAD TV                                           |  2525_13EF_13E_820000=--------                           |  zad tv=zadtv
 1_0_19_2B66_3F3_1_C00000_0_0_0        |  ZDF HD                                           |  2B66_3F3_1_C00000=--------                              |  zdf hd=zdf
 1_0_19_2BA2_3F2_1_C00000_0_0_0        |  ZDFinfo HD                                       |  2BA2_3F2_1_C00000=--------                              |  zdfinfo hd=zdfinfo
 1_0_16_1201_2B5C_13E_820000_0_0_0     |  ZED TV                                           |  1201_2B5C_13E_820000=--------                           |  zed tv=zedtv
